@@ -47,4 +47,22 @@ def est_valide(echiquier, ligne, colonne):
     return True
 
 
-afficher(echiquier)
+# backtracking : on essaie chaque colonne, si ça bloque plus loin on retire la dame
+def placer(echiquier, ligne):
+    if ligne == n:
+        return True  # toutes les dames sont placées
+
+    for colonne in range(n):
+        if est_valide(echiquier, ligne, colonne):
+            echiquier[ligne][colonne] = 1
+            if placer(echiquier, ligne + 1):
+                return True
+            echiquier[ligne][colonne] = 0  # retour en arrière
+
+    return False
+
+
+if placer(echiquier, 0):
+    afficher(echiquier)
+else:
+    print("Pas de solution")
