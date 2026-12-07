@@ -1,7 +1,8 @@
 [project]
 name = "python-victor-paul-nils"
 version = "0.1.0"
-description = "Add your description here"
+description = "Projet Python de Victor, Paul et Nils"
+authors = [{ name = "nilseuh", email = "184140655+nilseuh@users.noreply.github.com" }]
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = []
