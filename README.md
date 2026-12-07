@@ -4,9 +4,9 @@ Projet Python géré avec [uv](https://docs.astral.sh/uv/).
 
 ## Membres
 
-- Victor
-- Paul
-- Nils
+- Victor KOSCINZUCK
+- Paul PERROT
+- Nils BOZZI   
 
 ## Utilisation
 
