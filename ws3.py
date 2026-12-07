@@ -19,4 +19,32 @@ def afficher(echiquier):
         print()
 
 
+# on place les dames ligne par ligne, donc il suffit de regarder les lignes au-dessus
+def est_valide(echiquier, ligne, colonne):
+    # même colonne
+    for i in range(ligne):
+        if echiquier[i][colonne] == 1:
+            return False
+
+    # diagonale en haut à gauche
+    i = ligne - 1
+    j = colonne - 1
+    while i >= 0 and j >= 0:
+        if echiquier[i][j] == 1:
+            return False
+        i -= 1
+        j -= 1
+
+    # diagonale en haut à droite
+    i = ligne - 1
+    j = colonne + 1
+    while i >= 0 and j < n:
+        if echiquier[i][j] == 1:
+            return False
+        i -= 1
+        j += 1
+
+    return True
+
+
 afficher(echiquier)
