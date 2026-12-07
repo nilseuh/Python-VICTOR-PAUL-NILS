@@ -20,3 +20,4 @@ uv run python-victor-paul-nils
 - `ws1.py` : jeu du nombre mystère
 - `dichotomie.py` : recherche dichotomique
 - `ws3.py` : N-Reines, trouve une solution pour placer n dames sur un échiquier n x n
+- `ws4.py` : histogramme de la fréquence des lettres d'un texte
