@@ -1,7 +1,7 @@
 # Workshop 3 - N-Reines
 # Placer n dames sur un échiquier n x n sans qu'aucune ne soit en danger.
 
-n = 8
+n = int(input("Nombre de dames : "))
 
 # échiquier n x n rempli de 0 (1 = une dame)
 echiquier = []

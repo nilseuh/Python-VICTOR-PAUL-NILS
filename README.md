@@ -14,3 +14,9 @@ Projet Python géré avec [uv](https://docs.astral.sh/uv/).
 uv sync      # installe l'environnement
 uv run python-victor-paul-nils
 ```
+
+## Workshops
+
+- `ws1.py` : jeu du nombre mystère
+- `dichotomie.py` : recherche dichotomique
+- `ws3.py` : N-Reines, trouve une solution pour placer n dames sur un échiquier n x n
