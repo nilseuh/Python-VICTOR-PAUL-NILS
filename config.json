@@ -1,0 +1,9 @@
+{
+    "destination": "backup",
+    "fichiers": [
+        "ws1.py",
+        "dichotomie.py",
+        "src",
+        "fichier_qui_existe_pas.txt"
+    ]
+}
